@@ -1,0 +1,9 @@
+# study material, kept local
+notes/
+math/
+
+# artifacts
+__pycache__/
+*.pyc
+checkpoint.pt
+.DS_Store
